@@ -1,5 +1,21 @@
+@font-face {
+  font-family: "Fira Sans";
+  src: url("fonts/FiraSans-ExtraLightItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("fonts/Lora-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Trirong";
+  src: url("fonts/Trirong-Regular.ttf") format("truetype");
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: "Trirong";
 }
