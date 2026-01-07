@@ -27,33 +27,54 @@
   color: var(--dark-color);
 }
 
+body {
+  background-color: var(--light-color);
+  height: 100vh;
+  overflow: hidden;
+}
+
 header {
   width: 100vw;
   background-color: var(--cherry-color);
+  padding: 1vh 5vw;
+  line-height: 2rem;
 }
 
 h1 {
   font-family: "Fira Sans";
+  font-size: 2rem;
+  font-weight: 200;
   color: var(--light-color);
 }
 
 main {
-  background-color: var(--light-color);
+  box-shadow: 0 0 1vh 1vh var(--light-color);
+}
+
+section {
+  padding: 5vh 5vw;
 }
 
 h2 {
   font-family: "Lora";
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 
 /* Text sliding */
 
 ul {
+  margin: 0.5rem 0;
+  height: 4rem;
   list-style: none;
+  border-bottom: 2px dotted var(--dark-color);
   line-height: 1rem;
+  text-wrap: nowrap;
 }
 
 li {
   position: relative;
+  font-size: 1rem;
 }
 
 /* Two lines - Text sliding */
