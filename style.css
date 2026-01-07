@@ -19,3 +19,139 @@
   padding: 0;
   font-family: "Trirong";
 }
+
+h1 {
+  font-family: "Fira Sans";
+}
+
+h2 {
+  font-family: "Lora";
+}
+
+/* Text sliding */
+
+ul {
+  list-style: none;
+  line-height: 1rem;
+}
+
+li {
+  position: relative;
+}
+
+/* Two lines - Text sliding */
+
+.two-lines li {
+  animation: slide-for-two 8s infinite;
+}
+
+.two-lines li:nth-child(2) {
+  top: -1rem;
+  animation-delay: -4s;
+}
+
+@keyframes slide-for-two {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  5%,
+  45% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+
+  50% {
+    opacity: 0;
+    transform: translateY(-50%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+/* Three lines - Text sliding */
+
+.three-lines li {
+  animation: slide-for-three 12s infinite;
+}
+
+.three-lines li:nth-child(2) {
+  top: -1rem;
+  animation-delay: -8s;
+}
+
+.three-lines li:nth-child(3) {
+  top: -2rem;
+  animation-delay: -4s;
+}
+
+@keyframes slide-for-three {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  5%,
+  28% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+
+  33% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+/* Four lines - Text sliding */
+
+.four-lines li {
+  animation: slide-for-four 16s infinite;
+}
+
+.four-lines li:nth-child(2) {
+  top: -1rem;
+  animation-delay: -12s;
+}
+
+.four-lines li:nth-child(3) {
+  top: -2rem;
+  animation-delay: -8s;
+}
+
+.four-lines li:nth-child(4) {
+  top: -3rem;
+  animation-delay: -4s;
+}
+
+@keyframes slide-for-four {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  5%,
+  20% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+
+  25% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
